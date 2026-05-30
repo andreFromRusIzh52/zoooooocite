@@ -1,0 +1,12 @@
+Файл: public/robots.txt
+
+User-agent: *
+Allow: /
+Sitemap: https://lapkin.ru/sitemap.xml
+Disallow: /admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /profile/
+Disallow: /search
+Disallow: /order/
+Disallow: /favorites/
